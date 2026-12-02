@@ -8,6 +8,9 @@ position = "bottom"
 radius = 15
 thickness = 30
 
+[lockscreen]
+blur_intensity = 0.4899999890476465
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2

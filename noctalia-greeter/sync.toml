@@ -8,5 +8,9 @@
 scheme = "Gruvbox"
 theme_mode = "dark"
 
+
 [session]
 last = "Niri"
+
+[keykoard]
+layout = "no"
