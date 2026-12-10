@@ -2,9 +2,17 @@
 return {
     "mikavilpas/yazi.nvim",
     version = "*",
-    event = "VeryLazy",
+    lazy = false,
     dependencies = {
 	{ "nvim-lua/plenary.nvim", lazy = true },
     },
-    vim.keymap.set("n", "<leader>e", "<cmd>Yazi cwd<cr>", { desc = "Open Yazi in current working directory" })
+    init = function()
+        vim.g.loaded_netrwPlugin = 1
+    end,
+    opts = {
+        open_for_directories = true,
+    },
+    keys = {
+        { "<leader>e", "<cmd>Yazi cwd<cr>", desc = "Open Yazi in current working directory" },
+    },
 }
