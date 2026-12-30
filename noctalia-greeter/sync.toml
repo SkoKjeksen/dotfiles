@@ -12,5 +12,5 @@ theme_mode = "dark"
 [session]
 last = "Niri"
 
-[keykoard]
+[keyboard]
 layout = "no"

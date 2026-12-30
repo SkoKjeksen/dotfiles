@@ -10,7 +10,7 @@
             proportion 0.66667
         }
 	focus-ring {
-	    width 1
+	    width 2
 	    active-color "#fabd2f"
 	    inactive-color "#504945"
 	}
